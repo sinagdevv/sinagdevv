@@ -2,7 +2,7 @@
 
 <h2><img src="./assets/headers/about.svg" width="100%" alt="About" /></h2>
 
-**John Ray Cacananta** — Full-Stack Developer · AI Security · Cloud · Automation, based in Quezon City, Philippines.
+**John Ray Cacananta** — Full-Stack Developer · AI Security · Cloud · Automation, based in Quezon City, Philippines
 
 Core belief: an agent should know what it's allowed to do before it does it.
 
