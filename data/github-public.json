@@ -1,14 +1,32 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-04T05:19:32.796Z",
-  "publicRepositoryCount": 116,
+  "syncedAt": "2026-12-05T13:27:36.234Z",
+  "publicRepositoryCount": 117,
   "repositories": [
+    {
+      "name": "TERRAWINDOW---NASA",
+      "description": "",
+      "url": "https://github.com/sinagdevv/TERRAWINDOW---NASA",
+      "updatedAt": "2026-12-05T12:25:30Z",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "SENTISCOPE",
+      "description": "",
+      "url": "https://github.com/sinagdevv/SENTISCOPE",
+      "updatedAt": "2026-12-04T15:51:35Z",
+      "language": null,
+      "stars": 0,
+      "forks": 0
+    },
     {
       "name": "sinagdevv",
       "description": "",
       "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-03T03:57:10Z",
+      "updatedAt": "2026-12-04T05:19:34Z",
       "language": "PowerShell",
       "stars": 0,
       "forks": 0
@@ -66,15 +84,6 @@
       "language": "Jupyter Notebook",
       "stars": 0,
       "forks": 1
-    },
-    {
-      "name": "TERRAWINDOW---NASA",
-      "description": "",
-      "url": "https://github.com/sinagdevv/TERRAWINDOW---NASA",
-      "updatedAt": "2026-11-15T09:29:21Z",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0
     },
     {
       "name": "KERNEL-ZERO",
@@ -172,15 +181,6 @@
       "url": "https://github.com/sinagdevv/cacananta_barangayAI",
       "updatedAt": "2026-08-27T09:59:38Z",
       "language": "JavaScript",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "Bank-Account-Simulator",
-      "description": "LearnDepth Track 1 Internship – Project Submission",
-      "url": "https://github.com/sinagdevv/Bank-Account-Simulator",
-      "updatedAt": "2026-08-20T11:22:17Z",
-      "language": "Python",
       "stars": 0,
       "forks": 0
     }
