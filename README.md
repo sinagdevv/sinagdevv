@@ -4,7 +4,7 @@
 
 **John Ray Cacananta** — Full-Stack Developer · AI Security · Cloud · Automation, based in Quezon City, Philippines
 
-Core belief: an agent should know what it's allowed to do before it does it.
+Core belief: an agent should know what it's allowed to do before it does it
 
 <h2><img src="./assets/headers/focus.svg" width="100%" alt="Current Focus" /></h2>
 
