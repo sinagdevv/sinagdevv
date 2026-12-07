@@ -1,14 +1,23 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-06T13:38:42.342Z",
-  "publicRepositoryCount": 117,
+  "syncedAt": "2026-12-07T15:37:50.904Z",
+  "publicRepositoryCount": 118,
   "repositories": [
+    {
+      "name": "paws-and-pause",
+      "description": "A responsive cat café reservation website built with HTML, CSS, and JavaScript.",
+      "url": "https://github.com/sinagdevv/paws-and-pause",
+      "updatedAt": "2026-12-07T12:50:04Z",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0
+    },
     {
       "name": "sinagdevv",
       "description": "",
       "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-05T13:27:38Z",
+      "updatedAt": "2026-12-06T13:44:47Z",
       "language": "PowerShell",
       "stars": 0,
       "forks": 0
@@ -174,22 +183,13 @@
       "language": null,
       "stars": 0,
       "forks": 0
-    },
-    {
-      "name": "cacananta_barangayAI",
-      "description": "",
-      "url": "https://github.com/sinagdevv/cacananta_barangayAI",
-      "updatedAt": "2026-08-27T09:59:38Z",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0
     }
   ],
   "languages": [
     {
       "name": "Python",
       "repositories": 18,
-      "percent": 36
+      "percent": 35
     },
     {
       "name": "Java",
@@ -213,8 +213,8 @@
     },
     {
       "name": "CSS",
-      "repositories": 1,
-      "percent": 2
+      "repositories": 2,
+      "percent": 4
     },
     {
       "name": "JavaScript",
