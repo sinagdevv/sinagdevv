@@ -1,24 +1,24 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-07T15:37:50.904Z",
+  "syncedAt": "2026-12-08T15:39:07.000Z",
   "publicRepositoryCount": 118,
   "repositories": [
+    {
+      "name": "sinagdevv",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdevv",
+      "updatedAt": "2026-12-07T15:37:52Z",
+      "language": "PowerShell",
+      "stars": 0,
+      "forks": 0
+    },
     {
       "name": "paws-and-pause",
       "description": "A responsive cat café reservation website built with HTML, CSS, and JavaScript.",
       "url": "https://github.com/sinagdevv/paws-and-pause",
       "updatedAt": "2026-12-07T12:50:04Z",
       "language": "CSS",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "sinagdevv",
-      "description": "",
-      "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-06T13:44:47Z",
-      "language": "PowerShell",
       "stars": 0,
       "forks": 0
     },
