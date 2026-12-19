@@ -1,14 +1,23 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-18T10:37:59.911Z",
-  "publicRepositoryCount": 118,
+  "syncedAt": "2026-12-19T10:07:57.520Z",
+  "publicRepositoryCount": 119,
   "repositories": [
+    {
+      "name": "Anamnesis",
+      "description": "",
+      "url": "https://github.com/sinagdevv/Anamnesis",
+      "updatedAt": "2026-12-19T03:10:28Z",
+      "language": null,
+      "stars": 0,
+      "forks": 0
+    },
     {
       "name": "sinagdevv",
       "description": "",
       "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-17T11:01:52Z",
+      "updatedAt": "2026-12-18T10:38:02Z",
       "language": "PowerShell",
       "stars": 0,
       "forks": 0
@@ -172,15 +181,6 @@
       "url": "https://github.com/sinagdevv/Lego-Shop-",
       "updatedAt": "2026-09-17T19:25:30Z",
       "language": "HTML",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "DEVCON-Kids-Hub-2.0",
-      "description": "",
-      "url": "https://github.com/sinagdevv/DEVCON-Kids-Hub-2.0",
-      "updatedAt": "2026-09-08T23:39:30Z",
-      "language": null,
       "stars": 0,
       "forks": 0
     }
