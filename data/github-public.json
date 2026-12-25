@@ -1,24 +1,24 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-24T11:39:29.539Z",
+  "syncedAt": "2026-12-25T11:37:38.276Z",
   "publicRepositoryCount": 119,
   "repositories": [
-    {
-      "name": "sinagdevv",
-      "description": "",
-      "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-23T11:36:16Z",
-      "language": "PowerShell",
-      "stars": 0,
-      "forks": 0
-    },
     {
       "name": "HabiTara",
       "description": "",
       "url": "https://github.com/sinagdevv/HabiTara",
-      "updatedAt": "2026-12-19T03:10:28Z",
-      "language": null,
+      "updatedAt": "2026-12-25T04:19:39Z",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "sinagdevv",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdevv",
+      "updatedAt": "2026-12-24T11:39:31Z",
+      "language": "PowerShell",
       "stars": 0,
       "forks": 0
     },
@@ -194,22 +194,22 @@
     {
       "name": "Java",
       "repositories": 9,
-      "percent": 18
+      "percent": 17
     },
     {
       "name": "Jupyter Notebook",
       "repositories": 9,
-      "percent": 18
+      "percent": 17
     },
     {
       "name": "HTML",
       "repositories": 7,
-      "percent": 14
+      "percent": 13
     },
     {
       "name": "TypeScript",
-      "repositories": 4,
-      "percent": 8
+      "repositories": 5,
+      "percent": 10
     },
     {
       "name": "CSS",
