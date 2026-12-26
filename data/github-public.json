@@ -1,24 +1,24 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-25T11:37:38.276Z",
+  "syncedAt": "2026-12-26T11:03:25.471Z",
   "publicRepositoryCount": 119,
   "repositories": [
+    {
+      "name": "sinagdevv",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdevv",
+      "updatedAt": "2026-12-25T11:37:39Z",
+      "language": "PowerShell",
+      "stars": 0,
+      "forks": 0
+    },
     {
       "name": "HabiTara",
       "description": "",
       "url": "https://github.com/sinagdevv/HabiTara",
       "updatedAt": "2026-12-25T04:19:39Z",
       "language": "TypeScript",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "sinagdevv",
-      "description": "",
-      "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-24T11:39:31Z",
-      "language": "PowerShell",
       "stars": 0,
       "forks": 0
     },
