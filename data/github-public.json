@@ -1,15 +1,15 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-26T11:03:25.471Z",
-  "publicRepositoryCount": 119,
+  "syncedAt": "2026-12-27T11:14:13.229Z",
+  "publicRepositoryCount": 121,
   "repositories": [
     {
-      "name": "sinagdevv",
+      "name": "kinig",
       "description": "",
-      "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-25T11:37:39Z",
-      "language": "PowerShell",
+      "url": "https://github.com/sinagdevv/kinig",
+      "updatedAt": "2026-12-27T09:08:43Z",
+      "language": null,
       "stars": 0,
       "forks": 0
     },
@@ -17,8 +17,26 @@
       "name": "HabiTara",
       "description": "",
       "url": "https://github.com/sinagdevv/HabiTara",
-      "updatedAt": "2026-12-25T04:19:39Z",
+      "updatedAt": "2026-12-27T08:26:40Z",
       "language": "TypeScript",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "sinagdev_portfolio",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdev_portfolio",
+      "updatedAt": "2026-12-26T18:00:39Z",
+      "language": null,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "sinagdevv",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdevv",
+      "updatedAt": "2026-12-26T14:59:03Z",
+      "language": "PowerShell",
       "stars": 0,
       "forks": 0
     },
@@ -163,24 +181,6 @@
       "url": "https://github.com/sinagdevv/bulldogs-xchange",
       "updatedAt": "2026-10-19T08:50:40Z",
       "language": "TypeScript",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "flowguardai",
-      "description": "",
-      "url": "https://github.com/sinagdevv/flowguardai",
-      "updatedAt": "2026-10-02T06:33:24Z",
-      "language": null,
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "Lego-Shop-",
-      "description": "USERDES Activity ",
-      "url": "https://github.com/sinagdevv/Lego-Shop-",
-      "updatedAt": "2026-09-17T19:25:30Z",
-      "language": "HTML",
       "stars": 0,
       "forks": 0
     }
