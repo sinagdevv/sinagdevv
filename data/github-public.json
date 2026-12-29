@@ -1,15 +1,33 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-28T13:19:37.620Z",
+  "syncedAt": "2026-12-29T12:44:13.053Z",
   "publicRepositoryCount": 123,
   "repositories": [
     {
-      "name": "Revolusyon-N",
+      "name": "Revolusyon",
       "description": "",
-      "url": "https://github.com/sinagdevv/Revolusyon-N",
-      "updatedAt": "2026-12-28T13:15:11Z",
+      "url": "https://github.com/sinagdevv/Revolusyon",
+      "updatedAt": "2026-12-29T09:30:57Z",
       "language": "TypeScript",
+      "stars": 0,
+      "forks": 1
+    },
+    {
+      "name": "kinig",
+      "description": "Care begins with listening. A bilingual (Filipino–English), offline-first bedside communication prototype for hospital patients who cannot speak. Not clinically validated.",
+      "url": "https://github.com/sinagdevv/kinig",
+      "updatedAt": "2026-12-29T01:36:32Z",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "sinagdevv",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdevv",
+      "updatedAt": "2026-12-28T13:19:39Z",
+      "language": "PowerShell",
       "stars": 0,
       "forks": 0
     },
@@ -19,24 +37,6 @@
       "url": "https://github.com/sinagdevv/Tectra",
       "updatedAt": "2026-12-28T12:45:41Z",
       "language": "TypeScript",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "kinig",
-      "description": "Care begins with listening. A bilingual (Filipino–English), offline-first bedside communication prototype for hospital patients who cannot speak. Not clinically validated.",
-      "url": "https://github.com/sinagdevv/kinig",
-      "updatedAt": "2026-12-27T16:07:55Z",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "sinagdevv",
-      "description": "",
-      "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-27T11:14:14Z",
-      "language": "PowerShell",
       "stars": 0,
       "forks": 0
     },
