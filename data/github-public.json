@@ -1,17 +1,35 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-29T12:44:13.053Z",
-  "publicRepositoryCount": 123,
+  "syncedAt": "2026-12-30T11:58:16.097Z",
+  "publicRepositoryCount": 124,
   "repositories": [
+    {
+      "name": "ai-mentorship",
+      "description": "",
+      "url": "https://github.com/sinagdevv/ai-mentorship",
+      "updatedAt": "2026-12-30T08:34:12Z",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0
+    },
     {
       "name": "Revolusyon",
       "description": "",
       "url": "https://github.com/sinagdevv/Revolusyon",
-      "updatedAt": "2026-12-29T09:30:57Z",
+      "updatedAt": "2026-12-30T06:08:25Z",
       "language": "TypeScript",
       "stars": 0,
       "forks": 1
+    },
+    {
+      "name": "sinagdevv",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdevv",
+      "updatedAt": "2026-12-29T12:44:14Z",
+      "language": "PowerShell",
+      "stars": 0,
+      "forks": 0
     },
     {
       "name": "kinig",
@@ -19,15 +37,6 @@
       "url": "https://github.com/sinagdevv/kinig",
       "updatedAt": "2026-12-29T01:36:32Z",
       "language": "TypeScript",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "sinagdevv",
-      "description": "",
-      "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-28T13:19:39Z",
-      "language": "PowerShell",
       "stars": 0,
       "forks": 0
     },
@@ -174,22 +183,13 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0
-    },
-    {
-      "name": "K-RION",
-      "description": "",
-      "url": "https://github.com/sinagdevv/K-RION",
-      "updatedAt": "2026-10-31T08:50:02Z",
-      "language": null,
-      "stars": 0,
-      "forks": 0
     }
   ],
   "languages": [
     {
       "name": "Python",
       "repositories": 18,
-      "percent": 33
+      "percent": 32
     },
     {
       "name": "Java",
@@ -203,8 +203,8 @@
     },
     {
       "name": "TypeScript",
-      "repositories": 8,
-      "percent": 15
+      "repositories": 9,
+      "percent": 16
     },
     {
       "name": "HTML",
