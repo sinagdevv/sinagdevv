@@ -1,9 +1,18 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2026-12-30T11:58:16.097Z",
+  "syncedAt": "2026-12-31T12:27:17.581Z",
   "publicRepositoryCount": 124,
   "repositories": [
+    {
+      "name": "sinagdevv",
+      "description": "",
+      "url": "https://github.com/sinagdevv/sinagdevv",
+      "updatedAt": "2026-12-30T11:58:17Z",
+      "language": "PowerShell",
+      "stars": 0,
+      "forks": 0
+    },
     {
       "name": "ai-mentorship",
       "description": "",
@@ -21,15 +30,6 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 1
-    },
-    {
-      "name": "sinagdevv",
-      "description": "",
-      "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2026-12-29T12:44:14Z",
-      "language": "PowerShell",
-      "stars": 0,
-      "forks": 0
     },
     {
       "name": "kinig",
