@@ -1,24 +1,15 @@
 {
   "status": "ok",
   "username": "sinagdevv",
-  "syncedAt": "2027-01-01T12:55:21.423Z",
-  "publicRepositoryCount": 124,
+  "syncedAt": "2027-01-02T11:35:25.422Z",
+  "publicRepositoryCount": 123,
   "repositories": [
     {
       "name": "sinagdevv",
       "description": "",
       "url": "https://github.com/sinagdevv/sinagdevv",
-      "updatedAt": "2027-01-01T09:59:21Z",
+      "updatedAt": "2027-01-01T12:55:22Z",
       "language": "PowerShell",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "ai-mentorship",
-      "description": "",
-      "url": "https://github.com/sinagdevv/ai-mentorship",
-      "updatedAt": "2026-12-30T08:34:12Z",
-      "language": "TypeScript",
       "stars": 0,
       "forks": 0
     },
@@ -183,13 +174,22 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 0
+    },
+    {
+      "name": "K-RION",
+      "description": "",
+      "url": "https://github.com/sinagdevv/K-RION",
+      "updatedAt": "2026-10-31T08:50:02Z",
+      "language": null,
+      "stars": 0,
+      "forks": 0
     }
   ],
   "languages": [
     {
       "name": "Python",
       "repositories": 18,
-      "percent": 32
+      "percent": 33
     },
     {
       "name": "Java",
@@ -203,8 +203,8 @@
     },
     {
       "name": "TypeScript",
-      "repositories": 9,
-      "percent": 16
+      "repositories": 8,
+      "percent": 15
     },
     {
       "name": "HTML",
